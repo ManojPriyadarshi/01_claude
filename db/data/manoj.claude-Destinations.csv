@@ -1,0 +1,11 @@
+ID;address;city;postalCode;country;traveller_ID
+a47ac10b-58cc-4372-a567-1e02b2c3d001;88 Marina Boulevard, #24-01;Singapore;018981;Singapore;f47ac10b-58cc-4372-a567-0e02b2c3d001
+a47ac10b-58cc-4372-a567-1e02b2c3d002;Sheikh Zayed Road, Al Habtoor Tower;Dubai;00000;United Arab Emirates;f47ac10b-58cc-4372-a567-0e02b2c3d002
+a47ac10b-58cc-4372-a567-1e02b2c3d003;350 Fifth Avenue, Apt 42B;New York;10118;United States;f47ac10b-58cc-4372-a567-0e02b2c3d003
+a47ac10b-58cc-4372-a567-1e02b2c3d004;221B Baker Street;London;NW1 6XE;United Kingdom;f47ac10b-58cc-4372-a567-0e02b2c3d004
+a47ac10b-58cc-4372-a567-1e02b2c3d005;Via del Corso 45;Rome;00186;Italy;f47ac10b-58cc-4372-a567-0e02b2c3d005
+a47ac10b-58cc-4372-a567-1e02b2c3d006;12 Rue de Rivoli;Paris;75004;France;f47ac10b-58cc-4372-a567-0e02b2c3d006
+a47ac10b-58cc-4372-a567-1e02b2c3d007;1-1 Shibuya, Shibuya-ku;Tokyo;150-0002;Japan;f47ac10b-58cc-4372-a567-0e02b2c3d007
+a47ac10b-58cc-4372-a567-1e02b2c3d008;999 Sukhumvit Road;Bangkok;10110;Thailand;f47ac10b-58cc-4372-a567-0e02b2c3d008
+a47ac10b-58cc-4372-a567-1e02b2c3d009;Jalan Raya Ubud No. 88;Bali;80571;Indonesia;f47ac10b-58cc-4372-a567-0e02b2c3d009
+a47ac10b-58cc-4372-a567-1e02b2c3d010;42 George Street;Sydney;2000;Australia;f47ac10b-58cc-4372-a567-0e02b2c3d010

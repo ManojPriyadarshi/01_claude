@@ -1,0 +1,13 @@
+ID;userName;email;fullName;role_code;isActive;lastLoginAt;traveller_ID;createdBy;createdAt;modifiedAt
+d47ac10b-58cc-4372-a567-4e02b2c3d001;arjun.singh;arjun.singh@travelapp.com;Arjun Singh;ADMIN;true;2026-07-28T09:15:00Z;;system@travelapp.com;2025-11-01T08:00:00Z;2026-07-28T09:15:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d002;sarah.brown;sarah.brown@travelapp.com;Sarah Brown;ADMIN;true;2026-07-29T07:40:00Z;;system@travelapp.com;2025-12-05T10:30:00Z;2026-07-29T07:40:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d003;elena.lopez;elena.lopez@travelapp.com;Elena Lopez;AGENT;true;2026-07-27T13:20:00Z;;sarah.brown@travelapp.com;2026-01-10T09:00:00Z;2026-07-27T13:20:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d004;david.chen;david.chen@travelapp.com;David Chen;AGENT;true;2026-07-25T16:05:00Z;;sarah.brown@travelapp.com;2026-01-15T11:20:00Z;2026-07-25T16:05:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d005;fatima.khan;fatima.khan@travelapp.com;Fatima Khan;AGENT;false;2026-05-02T10:00:00Z;;sarah.brown@travelapp.com;2026-01-20T08:45:00Z;2026-05-02T10:00:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d006;rohan.sharma;rohan.sharma@gmail.com;Rohan Sharma;TRAVELLER;true;2026-07-29T06:50:00Z;f47ac10b-58cc-4372-a567-0e02b2c3d001;rohan.sharma@gmail.com;2026-01-15T09:35:00Z;2026-07-29T06:50:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d007;priya.patel;priya.patel@outlook.com;Priya Patel;TRAVELLER;true;2026-07-24T18:30:00Z;f47ac10b-58cc-4372-a567-0e02b2c3d002;priya.patel@outlook.com;2026-01-20T10:20:00Z;2026-07-24T18:30:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d008;michael.johnson;michael.johnson@yahoo.com;Michael Johnson;TRAVELLER;true;2026-07-26T12:10:00Z;f47ac10b-58cc-4372-a567-0e02b2c3d003;michael.johnson@yahoo.com;2026-02-01T08:05:00Z;2026-07-26T12:10:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d009;jessica.williams;jessica.williams@company.com;Jessica Williams;TRAVELLER;true;2026-07-23T09:45:00Z;f47ac10b-58cc-4372-a567-0e02b2c3d004;jessica.williams@company.com;2026-02-05T12:50:00Z;2026-07-23T09:45:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d010;lukas.mueller;lukas.mueller@gmx.de;Lukas Müller;TRAVELLER;false;2026-04-18T13:40:00Z;f47ac10b-58cc-4372-a567-0e02b2c3d005;lukas.mueller@gmx.de;2026-01-10T07:25:00Z;2026-04-18T13:40:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d011;claire.dubois;claire.dubois@orange.fr;Claire Dubois;TRAVELLER;true;2026-07-28T20:15:00Z;f47ac10b-58cc-4372-a567-0e02b2c3d006;claire.dubois@orange.fr;2026-02-14T15:05:00Z;2026-07-28T20:15:00Z
+d47ac10b-58cc-4372-a567-4e02b2c3d012;carlos.garcia;carlos.garcia@gmail.com;Carlos Garcia;TRAVELLER;false;2026-03-28T11:00:00Z;f47ac10b-58cc-4372-a567-0e02b2c3d009;carlos.garcia@gmail.com;2026-01-05T09:05:00Z;2026-03-28T11:00:00Z

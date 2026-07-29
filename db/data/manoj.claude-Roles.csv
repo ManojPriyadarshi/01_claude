@@ -1,0 +1,4 @@
+code;name;descr
+ADMIN;Administrator;Full system access and management privileges
+AGENT;Travel Agent;Manages traveller bookings and itineraries
+TRAVELLER;Traveller;Standard traveller user with self-service access

@@ -1,0 +1,11 @@
+ID;userName;firstName;lastName;gender;age;status_code;createdBy;createdAt;modifiedAt
+f47ac10b-58cc-4372-a567-0e02b2c3d001;rohan.sharma;Rohan;Sharma;Male;29;A;rohan.sharma@example.com;2026-01-15T09:30:00Z;2026-06-10T14:22:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d002;priya.patel;Priya;Patel;Female;34;A;priya.patel@example.com;2026-01-20T10:15:00Z;2026-06-12T11:05:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d003;michael.johnson;Michael;Johnson;Male;41;A;michael.johnson@example.com;2026-02-01T08:00:00Z;2026-05-28T16:40:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d004;jessica.williams;Jessica;Williams;Female;26;A;jessica.williams@example.com;2026-02-05T12:45:00Z;2026-06-01T09:10:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d005;lukas.mueller;Lukas;Müller;Male;37;I;lukas.mueller@example.com;2026-01-10T07:20:00Z;2026-04-18T13:33:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d006;claire.dubois;Claire;Dubois;Female;52;A;claire.dubois@example.com;2026-02-14T15:00:00Z;2026-06-20T10:50:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d007;kenji.tanaka;Kenji;Tanaka;Male;45;A;kenji.tanaka@example.com;2026-01-25T06:30:00Z;2026-05-15T08:25:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d008;soojin.kim;Soo-Jin;Kim;Female;22;A;soojin.kim@example.com;2026-03-01T11:10:00Z;2026-06-25T17:45:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d009;carlos.garcia;Carlos;Garcia;Male;60;I;carlos.garcia@example.com;2026-01-05T09:00:00Z;2026-03-30T12:12:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d010;maria.rodriguez;Maria;Rodriguez;Female;65;A;maria.rodriguez@example.com;2026-02-20T14:30:00Z;2026-06-05T09:55:00Z
